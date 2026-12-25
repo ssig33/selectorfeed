@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-ruby '3.4.9'
+ruby '4.1.0'
 
 gem 'rss'
 gem 'builder'
